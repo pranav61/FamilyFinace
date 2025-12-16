@@ -1,0 +1,5 @@
+{
+  "name": "FamilyFinance",
+  "description": "A comprehensive personal finance tracker for the family. Tracks income, expenses, investments, and credit cards with AI-powered insights.",
+  "requestFramePermissions": []
+}
